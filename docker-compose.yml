@@ -13,9 +13,6 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
-    # Если нужен доступ к БД с хоста — раскомментируй:
-    # ports:
-    #   - "5433:5432"
 
   migrate:
     image: migrate/migrate:4
