@@ -4,10 +4,10 @@ import (
 	"log"
 	"time"
 
-	appconfig "salestracker/internal/config"
-	"salestracker/internal/repository/postgres"
-	"salestracker/internal/service"
-	httptransport "salestracker/internal/transport/http"
+	appconfig "github.com/MarmulevSemyon/sales-tracker-service/internal/config"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/repository/postgres"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/service"
+	httptransport "github.com/MarmulevSemyon/sales-tracker-service/internal/transport/http"
 
 	"github.com/wb-go/wbf/dbpg"
 	"github.com/wb-go/wbf/ginext"

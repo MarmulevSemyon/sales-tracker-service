@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"salestracker/internal/domain"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/domain"
 
 	"github.com/wb-go/wbf/dbpg"
 )

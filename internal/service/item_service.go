@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"salestracker/internal/domain"
-	"salestracker/internal/dto"
-	"salestracker/internal/repository/postgres"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/domain"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/dto"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/repository/postgres"
 )
 
 var (

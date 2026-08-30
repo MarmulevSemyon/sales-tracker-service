@@ -8,9 +8,9 @@ import (
 	"strconv"
 	"time"
 
-	"salestracker/internal/domain"
-	"salestracker/internal/dto"
-	"salestracker/internal/service"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/domain"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/dto"
+	"github.com/MarmulevSemyon/sales-tracker-service/internal/service"
 
 	"github.com/wb-go/wbf/ginext"
 )
